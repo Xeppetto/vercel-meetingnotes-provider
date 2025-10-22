@@ -1,0 +1,19 @@
+# Speech-to-Text
+openai-whisper==20231117
+openai==1.6.1
+
+# Audio processing
+pydub==0.25.1
+soundfile==0.12.1
+
+# HTTP & API
+requests==2.31.0
+
+# Environment
+python-dotenv==1.0.0
+
+# Supabase
+supabase==2.3.0
+
+# Anthropic
+anthropic==0.17.0
